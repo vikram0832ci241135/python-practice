@@ -1,12 +1,4 @@
-# student = {"name": "Vikram", "age": 21}
 
-# student.update({"age": 22, "city": "Indore"})
-
-# print(student)
-# student = {"name": "Vikram", "age": 21}
-
-# print(student["name"])
-# print(student["age"])
 
 # student = {"name": "Vikram", "age": 21}
 
@@ -50,3 +42,36 @@
 #     print(value)
 
 # print(student.get("city", "Not Found"))
+
+
+student = {
+    "name": "Vikram",
+    "age": 21,
+    "branch": "CSIT",
+    "marks": 85
+}
+
+# Display all student details
+print("Student Details:")
+for key, value in student.items():
+    print(key, ":", value)
+
+# Display all keys
+print("\nAll Keys:")
+print(student.keys())
+
+# Display all values
+print("\nAll Values:")
+print(student.values())
+
+# Access value using get()
+print("\nStudent Name:", student.get("name"))
+
+# Add new data using setdefault()
+student.setdefault("city", "Indore")
+
+# Update existing data
+student.update({"marks": 92, "age": 22})
+
+print("\nUpdated Student Details:")
+print(student)
